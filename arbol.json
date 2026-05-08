@@ -1,0 +1,237 @@
+{
+  "pregunta": "¿Cuál es el objetivo del cultivo?",
+  "opciones": {
+
+    "productividad": {
+
+      "pregunta": "¿Cuál es la altitud del terreno?",
+      "opciones": {
+
+        "frio": {
+
+          "pregunta": "¿El terreno presenta heladas frecuentes?",
+          "opciones": {
+
+            "si": {
+
+              "pregunta": "¿Busca cultivos resistentes o de alta rentabilidad?",
+              "opciones": {
+
+                "resistentes": {
+                  "resultado": "Cultivar PAPA"
+                },
+
+                "rentabilidad": {
+
+                  "pregunta": "¿Cuenta con invernadero o protección climática?",
+                  "opciones": {
+
+                    "si": {
+                      "resultado": "Cultivar FRESA"
+                    },
+
+                    "no": {
+                      "resultado": "Cultivar QUINUA"
+                    }
+
+                  }
+                }
+              }
+            },
+
+            "no": {
+
+              "pregunta": "¿Qué tipo de humedad predomina en el suelo?",
+              "opciones": {
+
+                "humedo": {
+                  "resultado": "Cultivar PAPA"
+                },
+
+                "seco": {
+                  "resultado": "Cultivar QUINUA"
+                }
+
+              }
+            }
+          }
+        },
+
+
+        "templado": {
+
+          "pregunta": "¿Desea producción comercial o familiar?",
+          "opciones": {
+
+            "comercial": {
+
+              "pregunta": "¿Cuenta con acceso constante al agua?",
+              "opciones": {
+
+                "si": {
+                  "resultado": "Cultivar CAFÉ"
+                },
+
+                "no": {
+                  "resultado": "Cultivar CÍTRICOS"
+                }
+
+              }
+            },
+
+            "familiar": {
+
+              "pregunta": "¿Busca cultivos de consumo rápido?",
+              "opciones": {
+
+                "si": {
+                  "resultado": "Cultivar TOMATE"
+                },
+
+                "no": {
+
+                  "pregunta": "¿Desea cultivos permanentes?",
+                  "opciones": {
+
+                    "si": {
+                      "resultado": "Cultivar CAFÉ"
+                    },
+
+                    "no": {
+                      "resultado": "Cultivar TOMATE"
+                    }
+
+                  }
+                }
+
+              }
+            }
+
+          }
+
+        },
+
+
+        "calido": {
+
+          "pregunta": "¿Cuenta con acceso constante al agua?",
+          "opciones": {
+
+            "si": {
+
+              "pregunta": "¿Desea cultivos tropicales o industriales?",
+              "opciones": {
+
+                "tropicales": {
+                  "resultado": "Cultivar MANGO"
+                },
+
+                "industriales": {
+
+                  "pregunta": "¿Cuenta con gran extensión de terreno?",
+                  "opciones": {
+
+                    "si": {
+                      "resultado": "Cultivar CACAO"
+                    },
+
+                    "no": {
+                      "resultado": "Cultivar MANGO"
+                    }
+
+                  }
+
+                }
+
+              }
+
+            },
+
+            "no": {
+
+              "pregunta": "¿Desea cultivos resistentes a sequía?",
+              "opciones": {
+
+                "si": {
+                  "resultado": "Cultivar MANGO"
+                },
+
+                "no": {
+                  "resultado": "Cultivar TOMATE"
+                }
+
+              }
+
+            }
+
+          }
+
+        }
+
+      }
+
+    },
+
+
+    "consumo": {
+
+      "pregunta": "¿Cuál es el rango de pH del suelo?",
+      "opciones": {
+
+        "acido": {
+
+          "pregunta": "¿En qué temporada desea sembrar?",
+          "opciones": {
+
+            "lluviosa": {
+              "resultado": "Cultivar PAPA"
+            },
+
+            "seca": {
+              "resultado": "Cultivar TOMATE"
+            }
+
+          }
+
+        },
+
+        "neutro": {
+
+          "pregunta": "¿En qué temporada desea sembrar?",
+          "opciones": {
+
+            "lluviosa": {
+              "resultado": "Cultivar PAPA"
+            },
+
+            "seca": {
+              "resultado": "Cultivar TOMATE"
+            }
+
+          }
+
+        },
+
+        "alcalino": {
+
+          "pregunta": "¿La temporada es de alta o baja temperatura?",
+          "opciones": {
+
+            "alta": {
+              "resultado": "Cultivar MANGO"
+            },
+
+            "baja": {
+              "resultado": "Cultivar CAFÉ"
+            }
+
+          }
+
+        }
+
+      }
+
+    }
+
+  }
+}
